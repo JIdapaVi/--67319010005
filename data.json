@@ -1,0 +1,79 @@
+{
+  "users": [
+    {
+      "name": "จิดาภา",
+      "username": "จิดาภา",
+      "password": "123",
+      "role": "ผู้เรียน",
+      "profilePic": "http://localhost:3000/uploads/1770792735085-Login.png"
+    },
+    {
+      "name": "จิ",
+      "username": "ดา",
+      "password": "456",
+      "role": "instructor",
+      "email": "",
+      "profilePic": ""
+    },
+    {
+      "name": "อั้ม",
+      "username": "อั้ม",
+      "password": "456",
+      "role": "instructor",
+      "profilePic": ""
+    },
+    {
+      "name": "ตอง",
+      "username": "ตอง",
+      "password": "789",
+      "role": "instructor",
+      "profilePic": ""
+    },
+    {
+      "name": "jidapa",
+      "username": "ji",
+      "password": "123",
+      "role": "student",
+      "profilePic": ""
+    },
+    {
+      "name": "jidapa",
+      "username": "pa",
+      "password": "12345",
+      "role": "instructor",
+      "profilePic": ""
+    }
+  ],
+  "contents": [
+    {
+      "id": 1,
+      "title": "💻 เริ่มต้นเขียนโปรแกรม Python",
+      "author": "ครูพี่เจ",
+      "link": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "comments": [
+        {
+          "id": 1770788460061,
+          "sender": "จิดาภา",
+          "role": "ผู้เรียน",
+          "text": "ดี"
+        }
+      ],
+      "thumbnail": "https://via.placeholder.com/300x160?text=No+Image"
+    },
+    {
+      "id": 2,
+      "title": "🎨 พื้นฐานการออกแบบ UI",
+      "author": "Admin",
+      "link": "https://www.youtube.com/embed/zpOULjyy-n8",
+      "comments": [
+        {
+          "id": 1770788920854,
+          "sender": "จิดาภา",
+          "role": "ผู้เรียน",
+          "text": "ดี"
+        }
+      ],
+      "thumbnail": "https://via.placeholder.com/300x160?text=No+Image"
+    }
+  ]
+}
